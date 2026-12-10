@@ -29,3 +29,6 @@ Observation:
 Sum=A+B=ÁB+AB'
 Carry=A•B 
 Result= 2(A•B)+(A+B)
+
+
+The Simulation: https://circuitverse.org/users/489699/projects/1-bit-half-adder-b93cfe25-1091-4865-89f6-038875498846/simulator/embed
