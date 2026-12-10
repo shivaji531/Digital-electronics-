@@ -17,3 +17,15 @@ Components Used: Two digital toggle switches,
 Theory: An XOR gate (exclusive OR gate) outputs a high state (1) if and only if inputs are distinct from one another. If both inputs are identical (both 0 or both 1), the XOR gate outputs a low state(0). In arithmetic, this provides the unit place sum (a + b). 
 
 An AND gate outputs a high state (1) only when all inputs are simultaneously high (1). In arithmetic, this detects an overflow or carry out (a.b) when 1 + 1 is calculated.
+
+Observation:
+              input1.    input2.     Sum(output1).    Carry(output2).   Arithmetic 
+                0.         0.            0.              0.                0+0
+                1.         0.            1.              0.                0+1
+                0.         1.            1.              0.                1+0
+                1.         1.            0.              1.                1+1
+
+
+Sum=A+B=ÁB+AB'
+Carry=A•B 
+Result= 2(A•B)+(A+B)
