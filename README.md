@@ -8,6 +8,7 @@ Project #1
 
 
  Title: Design and Verification of a 1-bit Half Adder. 
+
 Objective: Arithmetic adding through binary language. 
 Components Used: Two digital toggle switches,
                  one 2-input XOR gate, 
