@@ -36,3 +36,37 @@ The Simulation: https://circuitverse.org/users/489699/projects/1-bit-half-adder-
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+Project #2.
+ Title: Design and verification of a 1-bit full adder. 
+
+Objective: Design and verification of a 1-bit full adder.
+
+Components used: 3 digital toggle switches, 
+                 2 2-input XOR gates, 
+                 2 2-input AND gates, 
+                 1 2-input OR gate, 
+                 2 digital LEDs. 
+
+
+Theory: As of Project 1, if two inputs are high state 1, it carries A.B. Now, an OR gate outputs a high state 1 if at least one of its inputs is high. It only outputs 0 when all inputs are low.  
+In a full adder, the OR gate combines the carry generated from the first addition, that is A+B, with carry generated from the second addition A+B+Cin. Since both half adders can never produce a carry simultaneously, an OR gate cleanly routes any generated carries to Cin. 
+
+
+
+Sum=A+B+C=A'B'C+AB'C'+A'BC'
+Carry=(A•B)+(Cin•(A+B))
+                            Result=2(carry)+(sum)
+
+
+
