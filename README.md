@@ -86,3 +86,6 @@ Carry=(A•B)+(Cin•(A+B))
 
 
 
+The simulation: https://circuitverse.org/users/489699/projects/1-bit-full-adder-ce4d098c-c923-4f4f-ad0d-f07a0874a116/simulator/embed
+
+
