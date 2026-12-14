@@ -89,3 +89,44 @@ Carry=(A•B)+(Cin•(A+B))
 The simulation: https://circuitverse.org/users/489699/projects/1-bit-full-adder-ce4d098c-c923-4f4f-ad0d-f07a0874a116/simulator/embed
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Project #4
+
+ Title: 4-Bit Ripple Carry Adder.
+
+
+ Components Used: 8-digit toggle switches,(A0,A1,A2,A3,B0,B1,B2,B3)
+                  1-digit ground switch,(Cin) 
+                  4 1-bit full adder {sub-circuits}, 
+                  5 digital output terminals.(S0,S1,S2,S3,Cout)
+
+
+
+ Theory: A multi-bit adder processes binary numbers bit by bit from the least significant bit (LSB) to the most significant bit (MSP), that is 0 to 15. 
+
+
+
+Observation:(The Ripple Effect) The carry bit must sequentially ripple through each full adder. The most significant sum bit (S3) and final carry out settle to their correct values.
+
+
