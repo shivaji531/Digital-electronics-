@@ -5,8 +5,10 @@
 
 2.One can't connect multiple inputs on 1 single node (causes contention error)
 
-3.On circuit board due to excess molten solder bleed btw 2 pins that are  together fusing them ( causes errors  during circuit analysis)
+3.On circuit board due to excess molten solder bleed btw 2 pins that are  together fusing them
+  ( causes errors  during circuit analysis)
 
-4.Gates are nothing but  unique combinations of resistors and transistors so digital electronics is correlated with circuit electronics 
+4.Gates are nothing but  unique combinations of resistors and transistors so digital electronics is correlated with circuit 
+  electronics 
 
 5.If the output of a cute looks back into its input through a loop of gates with net conversion without a flip flop or clock to hold it the circuit cant settle this causes the output device (let bulb) to get on signal ad off signal at a time 
