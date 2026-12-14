@@ -57,6 +57,12 @@ The Simulation: https://circuitverse.org/users/489699/projects/1-bit-half-adder-
 
 
 
+
+
+
+
+
+
 Project #2.
  Title: Design and verification of a 1-bit full adder. 
 
