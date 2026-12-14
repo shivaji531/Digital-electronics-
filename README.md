@@ -133,5 +133,6 @@ Observation:(The Ripple Effect) The carry bit must sequentially ripple through e
 
 
 
+
 The simulation: https://circuitverse.org/users/489699/projects/4-bit-full-adder-1508d97a-9cc4-4b90-aa9b-b962eaa2be02/simulator/embed
 
