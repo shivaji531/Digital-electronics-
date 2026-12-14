@@ -130,3 +130,8 @@ Project #3
 Observation:(The Ripple Effect) The carry bit must sequentially ripple through each full adder. The most significant sum bit (S3) and final carry out settle to their correct values.
 
 
+
+
+
+The simulation:https://circuitverse.org/users/489699/projects/4-bit-full-adder-1508d97a-9cc4-4b90-aa9b-b962eaa2be02/simulator/embed
+
