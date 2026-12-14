@@ -116,10 +116,10 @@ Project #3
  Title: 4-Bit Ripple Carry Adder.
 
 
- Components Used: 8-digit toggle switches,(A0,A1,A2,A3,B0,B1,B2,B3)
-                  1-digit ground switch,(Cin) 
+ Components Used: 8-digit toggle switches (A0,A1,A2,A3,B0,B1,B2,B3),
+                  1-digit ground switch,
                   4 1-bit full adder {sub-circuits}, 
-                  5 digital output terminals.(S0,S1,S2,S3,Cout)
+                  5 digital output terminals (S0,S1,S2,S3,Cout).
 
 
 
