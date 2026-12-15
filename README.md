@@ -136,3 +136,37 @@ Observation:(The Ripple Effect) The carry bit must sequentially ripple through e
 
 The simulation: https://circuitverse.org/users/489699/projects/4-bit-full-adder-1508d97a-9cc4-4b90-aa9b-b962eaa2be02/simulator/embed
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Project #4
+
+Title: Digital 4-Bit Adder-Subtractor.
+
+ Components Required: One input switch (Mode M),
+                      Eight input switches(A0,A1,A2,A3)(B0,B1,B2,B3) ,
+                      Four input XOR gates,
+                      One 4-bit full adder (sub-circuit),
+                      Five output bulbs(S0,S1,S2,S3)
+
+Theory: (Can't explain in words therefore check out my video)
