@@ -12,3 +12,6 @@
   electronics 
 
 5.If the output of a cute looks back into its input through a loop of gates with net conversion without a flip flop or clock to hold it the circuit cant settle this causes the output device (let bulb) to get on signal ad off signal at a time 
+
+6.The position of the bulb decides the number in the binary language so if the position first then the number in arthematic is 1 ,if second then 2
+if third position then 4 if fourth then 8 and so on (16,32,64........)
