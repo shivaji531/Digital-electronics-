@@ -1,7 +1,7 @@
 #Things we should know while doing projects in digital electronics#
 
 
-1. all the bench in the circuit(any) must be connected with something, if nothing is there to connect, connect it with ground that is 0Volts to avoid any useless current passes in the circuit 
+1. all the nodes in the circuit(any) must be connected with something, if nothing is there to connect, connect it with ground that is 0Volts to avoid any useless current passes in the circuit 
 
 2.One can't connect multiple inputs on 1 single node (causes contention error)
 
